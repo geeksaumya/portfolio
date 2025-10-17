@@ -55,7 +55,7 @@ const Certificates = () => {
         {
           title: "Managing Migrations",
           date: "March 19, 2025",
-          link: "https://www.notion.so/coursera.org/programs/computer-science-engineering-second-year-lqld4/learn/django-database-migrations"
+          link: "https://www.coursera.org/account/accomplishments/verify/AN2M4BVQ1SXU"
         },
         {
           title: "Django Web Framework (Meta)",
